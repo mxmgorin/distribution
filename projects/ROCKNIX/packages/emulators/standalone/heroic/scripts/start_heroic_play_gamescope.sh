@@ -42,5 +42,6 @@ if [ -z "${WIDTH:-}" ]; then
   exit 1
 fi
 
+export PROTON_PREFER_SDL=1
 cd "$(dirname "${HEROIC_BIN}")" || exit 1
 gamescope -f -W "${WIDTH}" -H "${HEIGHT}" -- "${HEROIC_BIN}" --no-sandbox "$@"

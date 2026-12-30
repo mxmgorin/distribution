@@ -24,6 +24,7 @@ if ! resolve_heroic_bin; then
 fi
 
 export ELECTRON_OZONE_PLATFORM_HINT=wayland
+export PROTON_PREFER_SDL=1
 HEROIC_ARGS=(--no-sandbox --ozone-platform=wayland)
 if [ "${1:-}" = "--no-gui" ]; then
   HEROIC_ARGS=(--no-gui "${HEROIC_ARGS[@]}")
